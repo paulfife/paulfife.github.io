@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register Cruncher — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         margin: 0 auto; max-width: 42rem; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .muted { opacity: .7; font-size: .9rem; }
+  hr { border: 0; border-top: 1px solid currentcolor; opacity: .2; margin: 2.5rem 0; }
+</style>
+</head>
+<body>
+<h1>Register Cruncher — Privacy Policy</h1>
+<p class="muted">Effective December 10, 2026 · Applies to the Register Cruncher Android app</p>
+
+<h2>Short version</h2>
+<p>Register Cruncher is a checkbook register and budgeting app. Your financial data never
+leaves your phone unless you deliberately export or back it up somewhere yourself. The app
+has no servers, no accounts, no ads, no analytics, and no tracking. Purchases, if you choose
+to make them, are processed entirely by Google Play.</p>
+
+<h2>Where your data lives</h2>
+<p>Everything you enter — accounts, transactions, categories, schedules — is stored in a
+database on your device and nowhere else. The app does not use any server of mine, and it
+does not create an account for you anywhere. Android's cloud backup for the app is switched
+off, so the operating system does not quietly copy your data to Google Drive either.</p>
+
+<h2>What the app never does</h2>
+<ul>
+<li>No analytics or telemetry of my own — I cannot see how you use the app.</li>
+<li>No advertising, and no ad networks.</li>
+<li>No crash reporting or error collection.</li>
+<li>No tracking of you across apps or services.</li>
+</ul>
+
+<h2>Android permissions</h2>
+<p>The app's own code declares no Android permissions. The installed app does include a
+short list of standard permissions that Google's and AndroidX's bundled libraries merge in
+automatically:</p>
+<ul>
+<li><strong>Use biometric hardware</strong> — for the optional app lock (fingerprint or
+device credential).</li>
+<li><strong>Wake lock, network state, boot completion, foreground service</strong> — for
+the scheduled-backup scheduler, including rescheduling your backups after a phone
+restart.</li>
+<li><strong>Google Play Billing</strong> — for the optional in-app purchase.</li>
+<li><strong>Internet</strong> — merged in by the Play Billing Library, which carries
+Google's own diagnostics code. The app itself makes no network requests; purchase and
+diagnostic traffic is Google's code talking to Google, covered by
+<a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+</ul>
+<p>None of these give the app access to your financial data beyond your own device.</p>
+
+<h2>Data you move yourself</h2>
+<p>Two features move data at your direction, and only at your direction:</p>
+<ul>
+<li><strong>Exports</strong> (CSV) and <strong>backups</strong> write to a file location you
+pick with the system picker — a folder on your device, or any cloud provider's folder you
+choose. The file belongs to you and goes wherever you sent it. I never receive it.</li>
+<li><strong>Scheduled off-device backups</strong> run on your schedule to a folder you
+chose, through the same system picker. The destination is yours; I have no access to it.</li>
+</ul>
+<p>Be aware: <strong>backup files are not encrypted</strong>. They are compressed copies of
+your full financial history (gzip JSON). Protect the destination you choose the same way you
+protect anything with your account numbers in it.</p>
+
+<h2>Purchases and the free trial</h2>
+<p>The app offers a 14-day full-access trial, after which an optional one-time purchase
+unlocks unlimited editing (a free $0 "trial activation" product anchors the trial to your
+Google account). Both are processed by <strong>Google Play Billing</strong>: Google handles
+the payment and your card details — I never see them. I can see basic order records (which
+product, the date, an order number) in my Play Console, which is Google's system; that is
+the extent of it. Purchase state is cached on your device and re-delivered by Google Play
+after a reinstall. Using the app creates no account with me.</p>
+
+<h2>Sending feedback</h2>
+<p>The <strong>Send feedback</strong> action opens your own email app with my address
+(registercruncher@gmail.com) filled in. Nothing is sent unless you press send in your mail
+app.</p>
+
+<h2>Third parties</h2>
+<p>There are effectively two: <strong>Google</strong>, if you make a purchase or the Billing
+library runs its diagnostics (covered by Google's policy linked above); and <strong>any
+cloud provider you choose</strong> for backups — that relationship is yours, not the app's.
+No other third party receives anything, because the app has no other network code.</p>
+
+<h2>Children</h2>
+<p>The app is a financial tool, not directed at children, and it collects nothing from
+anyone — children included.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy ever needs to change, the new version will appear at this address with a
+new effective date at the top.</p>
+
+<hr>
+<p>Questions about privacy? Email
+<a href="mailto:registercruncher@gmail.com">registercruncher@gmail.com</a>.</p>
+<p class="muted">© 2026 Paul Fife · Register Cruncher</p>
+</body>
+</html>
