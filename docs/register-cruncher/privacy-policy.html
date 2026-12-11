@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>Register Cruncher — Privacy Policy</h1>
-<p class="muted">Effective December 10, 2026 · Applies to the Register Cruncher Android app</p>
+<p class="muted">Effective December 11, 2026 · Applies to the Register Cruncher Android app</p>
 
 <h2>Short version</h2>
 <p>Register Cruncher is a checkbook register and budgeting app. Your financial data never
@@ -65,8 +65,14 @@ choose. The file belongs to you and goes wherever you sent it. I never receive i
 <li><strong>Scheduled off-device backups</strong> run on your schedule to a folder you
 chose, through the same system picker. The destination is yours; I have no access to it.</li>
 </ul>
-<p>Be aware: <strong>backup files are not encrypted</strong>. They are compressed copies of
-your full financial history (gzip JSON). Protect the destination you choose the same way you
+<p>Backups are <strong>unencrypted by default</strong>: they are compressed copies of your full
+financial history (gzip JSON). If you set a <strong>Backup passphrase</strong> (Settings →
+Backup), every backup the app writes — manual, one-time-passphrase, scheduled, and the safety
+copy it makes before a restore — is encrypted with AES-256 before it leaves the app. The
+passphrase is stored only on your device and is never included in any backup file.
+<strong>If you forget it, that backup cannot be opened — there is no recovery.</strong>
+Changing or clearing the passphrase does not re-encrypt existing files; each encrypted backup
+needs the passphrase it was created with. Protect the destination you choose the same way you
 protect anything with your account numbers in it.</p>
 
 <h2>Purchases and the free trial</h2>
