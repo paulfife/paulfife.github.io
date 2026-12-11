@@ -22,7 +22,10 @@
 <p>Register Cruncher is a checkbook register and budgeting app. Your financial data never
 leaves your phone unless you deliberately export or back it up somewhere yourself. The app
 has no servers, no accounts, no ads, no analytics, and no tracking. Purchases, if you choose
-to make them, are processed entirely by Google Play.</p>
+to make them, are processed entirely by Google Play. One optional feature uses the network:
+exchange-rate lookups send only currency codes (such as CAD and USD) to a public rates
+service — never your amounts, accounts, or any personal data — and can be turned off in
+Settings → General.</p>
 
 <h2>Where your data lives</h2>
 <p>Everything you enter — accounts, transactions, categories, schedules — is stored in a
@@ -39,9 +42,9 @@ off, so the operating system does not quietly copy your data to Google Drive eit
 </ul>
 
 <h2>Android permissions</h2>
-<p>The app's own code declares no Android permissions. The installed app does include a
-short list of standard permissions that Google's and AndroidX's bundled libraries merge in
-automatically:</p>
+<p>The app itself declares one permission — <strong>Internet</strong>, for optional
+exchange-rate lookups (below). The installed app also includes a short list of standard
+permissions that Google's and AndroidX's bundled libraries merge in automatically:</p>
 <ul>
 <li><strong>Use biometric hardware</strong> — for the optional app lock (fingerprint or
 device credential).</li>
@@ -49,10 +52,16 @@ device credential).</li>
 the scheduled-backup scheduler, including rescheduling your backups after a phone
 restart.</li>
 <li><strong>Google Play Billing</strong> — for the optional in-app purchase.</li>
-<li><strong>Internet</strong> — merged in by the Play Billing Library, which carries
-Google's own diagnostics code. The app itself makes no network requests; purchase and
-diagnostic traffic is Google's code talking to Google, covered by
-<a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+<li><strong>Internet</strong> — declared by the app itself for one optional feature:
+looking up reference exchange rates from <strong>api.frankfurter.dev</strong> (Frankfurter),
+used to suggest a destination amount on cross-currency transfers and to estimate converted
+account totals. A lookup sends only two currency codes — never amounts, account names, or
+anything that identifies you — and Frankfurter states that it does not log requests (its
+public instance sits behind Cloudflare edge caching, which keeps aggregate traffic stats
+only). Turn <strong>Look up currency exchange rates</strong> off in Settings → General and
+the app makes no network requests of its own at all; amounts can always be entered manually
+instead. (The Play Billing Library also merges this permission for Google's own diagnostics
+traffic, covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.)</li>
 </ul>
 <p>None of these give the app access to your financial data beyond your own device.</p>
 
@@ -90,10 +99,12 @@ after a reinstall. Using the app creates no account with me.</p>
 app.</p>
 
 <h2>Third parties</h2>
-<p>There are effectively two: <strong>Google</strong>, if you make a purchase or the Billing
-library runs its diagnostics (covered by Google's policy linked above); and <strong>any
-cloud provider you choose</strong> for backups — that relationship is yours, not the app's.
-No other third party receives anything, because the app has no other network code.</p>
+<p>There are effectively three: <strong>Google</strong>, if you make a purchase or the Billing
+library runs its diagnostics (covered by Google's policy linked above); <strong>Frankfurter</strong>
+(api.frankfurter.dev), if exchange-rate lookups are on — it receives only currency codes, as
+described under Android permissions above; and <strong>any cloud provider you choose</strong> for
+backups — that relationship is yours, not the app's. Apart from these, no other third party
+receives anything, because the app has no other network code.</p>
 
 <h2>Children</h2>
 <p>The app is a financial tool, not directed at children, and it collects nothing from
